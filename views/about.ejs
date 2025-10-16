@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/about.css">
+</head>
+<body>
+    
+    <div class="profile-card">
+        <div class="profile-image">
+            <img src="<%= profile.image %>" alt="">
+        </div>
+    <h2 class="profile-name"><%= profile.name %></h2>
+    <p class="profile-username"><%= profile.userName %></p>
+    <p class="profile-bio"><%= profile.bio %></p>
+    <P class="profile-friends"><%= profile.friends %></P>
+    <a href="/friends" class="add-friend-btn">Friends</a><br>
+    <div>
+        <h3 class="profile-post"><%= profile.post %></h3>
+        <p>I had time to chill with stacy my dog today #i love dogs #doglover</p>
+        <img src="<%= profile.image2 %>" alt="">
+        <div>
+            <p>starting this new series today, can"t wait to update y'all #chat e chat #active</p>
+            <!-- <img src="<%= profile.image2 %>" alt=""> -->
+        </div>
+        
+    <!-- </div>
+     <a href="/" class="back-link"><button>back</button></a>
+    </div> -->
+
+    <a href="/" class="back-link">back</a>
+    
+
+</body>
+</html>

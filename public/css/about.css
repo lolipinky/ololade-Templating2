@@ -1,0 +1,160 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Style */
+body {
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: #ffffffcc;
+  backdrop-filter: blur(12px);
+  border-radius: 25px;
+  padding: 40px 30px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Profile Image */
+.profile-image {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+}
+
+.profile-image img {
+  width: 120px;
+  height: 120px;
+  aspect-ratio: 1 / 1;          /* Ensure it's a square */
+  border-radius: 50%;           /* Makes it a circle */
+  object-fit: cover;            /* Crops the image nicely */
+  display: block;
+  border: 4px solid #ff80ab;
+  box-shadow: 0 4px 12px rgba(255, 128, 171, 0.3);
+}
+
+
+/* Name */
+.profile-name {
+  font-size: 1.8rem;
+  color: #d81b60;
+  margin-bottom: 5px;
+}
+
+/* Username */
+.profile-username {
+  font-size: 1rem;
+  color: #888;
+  margin-bottom: 15px;
+}
+
+/* Bio */
+.profile-bio {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* Friends Count */
+.profile-friends {
+  font-weight: bold;
+  color: #00796b;
+  margin-bottom: 20px;
+}
+
+/* Friend Button */
+.add-friend-btn {
+  display: inline-block;
+  background-color: #ff80ab;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 1rem;
+  margin-bottom: 30px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.add-friend-btn:hover {
+  background-color: #ec407a;
+  transform: scale(1.05);
+}
+
+/* Posts Section */
+.profile-post {
+  font-size: 1.3rem;
+  color: #6a1b9a;
+  margin-bottom: 10px;
+}
+
+.profile-card p {
+  font-size: 1rem;
+  color: #4a4a4a;
+  margin: 10px 0;
+}
+
+.profile-card img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 10px;
+  border: 2px solid #f8bbd0;
+}
+
+
+
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #ff80ab;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.back-link:hover {
+  color: #b71c1c;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 30px 20px;
+  }
+
+  .profile-name {
+    font-size: 1.5rem;
+  }
+
+  .add-friend-btn {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+
+  .profile-post {
+    font-size: 1.2rem;
+  }
+}
+
+

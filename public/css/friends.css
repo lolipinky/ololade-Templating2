@@ -1,0 +1,152 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+  color: #333;
+  padding: 30px 15px;
+}
+
+/* TITLE */
+.people-ymk {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #d81b60;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+/* MAIN CONTAINER */
+.main-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* PERSON CARDS */
+.person1, .person2, .person3, .person4, .person5 {
+  background: #ffffffcc;
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  padding: 15px 20px;
+  margin: 15px 0;
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #f8bbd0;
+}
+
+/* HOVER EFFECT */
+.person1:hover,
+.person2:hover,
+.person3:hover,
+.person4:hover,
+.person5:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* FRIEND PROFILE IMAGES */
+.person1 img,
+.person2 img,
+.person3 img,
+.person4 img,
+.person5 img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff80ab;
+  box-shadow: 0 2px 8px rgba(255, 128, 171, 0.3);
+}
+
+/* FRIEND NAMES */
+.person1 p,
+.person2 p,
+.person3 p,
+.person4 p,
+.person5 p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #4a148c;
+}
+
+/* BACK BUTTON */
+.friends-back-btn {
+  display: block;
+  width: fit-content;
+  margin: 50px auto 0;
+  text-align: center;
+  text-decoration: none;
+}
+
+.friends-back-btn button {
+  background-color: #ff80ab;
+  color: white;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.friends-back-btn button:hover {
+  background-color: #ec407a;
+  transform: scale(1.05);
+}
+
+/* REMOVE LINK UNDERLINES & OVERRIDES */
+.main-div a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .person1,
+  .person2,
+  .person3,
+  .person4,
+  .person5 {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .person1 img,
+  .person2 img,
+  .person3 img,
+  .person4 img,
+  .person5 img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .person1 p,
+  .person2 p,
+  .person3 p,
+  .person4 p,
+  .person5 p {
+    font-size: 1rem;
+  }
+
+  .friends-back-btn button {
+    font-size: 0.95rem;
+    padding: 10px 25px;
+  }
+}

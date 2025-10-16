@@ -1,0 +1,74 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4a4a4a;
+}
+
+main {
+  background-color: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 50px 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* Title Message */
+main h1 {
+  font-size: 2rem;
+  color: #d81b60;
+  margin-bottom: 20px;
+}
+
+/* Button / Link */
+main a {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #ff80ab;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+main a:hover {
+  background-color: #ec407a;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  main {
+    padding: 40px 20px;
+  }
+
+  main h1 {
+    font-size: 1.7rem;
+  }
+
+  main a {
+    font-size: 0.95rem;
+    padding: 10px 25px;
+  }
+}
+
+
+
+
+

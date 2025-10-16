@@ -1,0 +1,109 @@
+[
+    {
+         "name": "Joy Shay",
+        "userName": "Joyous23",
+        "bio":" unstable? yes. unbothered? also yes!",
+        "image":"/images/image1.jpg",
+       " friends": "20k Friends",
+        "addFriends": "Add new friends",
+        "post": " Posts",
+        "image2":"/images/dogimage.jpg"
+        
+        
+        
+    },
+    {
+        "name": "Simon Lee",
+        "userName": "Joyouslee",
+        "bio":" Jesus is King!",
+        "image":"/images/image5.jpg",
+       "friends": "500 Friends",
+        "post": [
+        {
+            "text": "pretty dope, might actually get one",
+            "image": "/images/iphone.jpg"
+        },
+        {
+            "text": "psalms 23 kind of day",
+            "image": "/images/psalms.jpg"
+        },
+        {
+            "text": "Don't forget to say your daily prayers📖!"
+        }
+    ]
+         
+    },
+    {
+        "name": "Rachael Samuel",
+        "userName": "rachellovescoding",
+        "bio":" I love ramen but most importantly i love coding .  follow on gitub @rachelwritescodes",
+        "image":"/images/image2.jpg",
+       "friends": "2500 Friends",
+         "post": [
+        {
+            "text": "just a regular day in my life #rachellovescoding #regular😊!",
+            "image": "/images/2020.jpg"
+        },
+        
+        {
+            "text": "I want to go for a december party, invite me out this year guys😍"}
+            
+    ]
+
+    },
+    {
+         "name": "Dorcas Lucas",
+        "userName": "lilmissdorcas",
+        "bio":" Live well, we ain't staying here long enough. streamer, videographer, i can do all😊",
+        "image":"/images/image3.jpg",
+       "friends": "771 Friends",
+        "post": [
+        {
+            "text": "I miss 2020 arghhh, wish i could go back in time",
+            "image": "/images/techie.jpg"
+        },
+        
+        {
+            "text": "Building my mini social app! haha, have any job for me, contact: rachel38@gmail.com"}
+            
+    ]
+
+    },
+    {
+          "name": "Bethy gee",
+        "userName": "BnERD",
+        "bio":" Harvard student. I read for a living.",
+        "image":"/images/image4.jpg",
+       "friends": "5000 Friends",
+        "post":[
+        {
+            "text": "Greatest college in the world!",
+            "image": "/images/harvard.jpg"
+        },
+        
+        {
+            "text": "Dorm day🛌",
+        "image": "/images/dorm.jpg"}
+            
+    ]
+
+    },
+    {
+         "name": "Paul Blanchard",
+        "userName": "iamPAUL",
+        "bio":" Lifestyle Influencer. Travel Influencer. I post!.",
+        "image":"/images/image6.jpg",
+       "friends": "100,000 friends",
+        "post": [
+        {
+            "text": "world tour #baliday #wherenext?",
+            "image": "/images/bali.jpg"
+        },
+        
+        {
+            "text": " world tour #seychelles",
+        "image": "/images/seychelles.jpg"}
+            
+    ]
+    }
+]
